@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [1019-squares-of-a-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 | [1023-camelcase-matching](https://github.com/pravin4422/Daily_LeetCode/tree/master/1023-camelcase-matching) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1089-duplicate-zeros](https://github.com/pravin4422/Daily_LeetCode/tree/master/1089-duplicate-zeros) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1207-unique-number-of-occurrences](https://github.com/pravin4422/Daily_LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0922-sort-array-by-parity-ii) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [1019-squares-of-a-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1019-squares-of-a-sorted-array) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pravin4422/Daily_LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2113-find-the-kth-largest-integer-in-the-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2113-find-the-kth-largest-integer-in-the-array) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0447-number-of-boomerangs](https://github.com/pravin4422/Daily_LeetCode/tree/master/0447-number-of-boomerangs) |
 | [0507-perfect-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0507-perfect-number) |
 | [0633-sum-of-square-numbers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1289-day-of-the-week](https://github.com/pravin4422/Daily_LeetCode/tree/master/1289-day-of-the-week) |
 | [2383-add-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/2383-add-two-integers) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/pravin4422/Daily_LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/pravin4422/Daily_LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/pravin4422/Daily_LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/pravin4422/Daily_LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Prefix Sum
 |  |
