@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/pravin4422/Daily_LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0925-long-pressed-name](https://github.com/pravin4422/Daily_LeetCode/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0777-swap-adjacent-in-lr-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0809-expressive-words](https://github.com/pravin4422/Daily_LeetCode/tree/master/0809-expressive-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/pravin4422/Daily_LeetCode/tree/master/0821-shortest-distance-to-a-character) |
+| [0925-long-pressed-name](https://github.com/pravin4422/Daily_LeetCode/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [1023-camelcase-matching](https://github.com/pravin4422/Daily_LeetCode/tree/master/1023-camelcase-matching) |
 | [1297-maximum-number-of-balloons](https://github.com/pravin4422/Daily_LeetCode/tree/master/1297-maximum-number-of-balloons) |
