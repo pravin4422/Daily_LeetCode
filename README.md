@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/pravin4422/Daily_LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [1019-squares-of-a-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1019-squares-of-a-sorted-array) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/pravin4422/Daily_LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [1019-squares-of-a-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1019-squares-of-a-sorted-array) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/pravin4422/Daily_LeetCode/tree/master/0771-jewels-and-stones) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0809-expressive-words](https://github.com/pravin4422/Daily_LeetCode/tree/master/0809-expressive-words) |
+| [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [1023-camelcase-matching](https://github.com/pravin4422/Daily_LeetCode/tree/master/1023-camelcase-matching) |
 | [1297-maximum-number-of-balloons](https://github.com/pravin4422/Daily_LeetCode/tree/master/1297-maximum-number-of-balloons) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pravin4422/Daily_LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/pravin4422/Daily_LeetCode/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/pravin4422/Daily_LeetCode/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/0881-boats-to-save-people) |
+| [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [2154-minimum-moves-to-convert-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/2154-minimum-moves-to-convert-string) |
