@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/pravin4422/Daily_LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0922-sort-array-by-parity-ii) |
+| [0930-binary-subarrays-with-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/pravin4422/Daily_LeetCode/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/pravin4422/Daily_LeetCode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/pravin4422/Daily_LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/pravin4422/Daily_LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/pravin4422/Daily_LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0904-fruit-into-baskets) |
+| [0930-binary-subarrays-with-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/pravin4422/Daily_LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/pravin4422/Daily_LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/pravin4422/Daily_LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/pravin4422/Daily_LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
