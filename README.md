@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1289-day-of-the-week](https://github.com/pravin4422/Daily_LeetCode/tree/master/1289-day-of-the-week) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2383-add-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/2383-add-two-integers) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/pravin4422/Daily_LeetCode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pravin4422/Daily_LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/pravin4422/Daily_LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Union Find
 |  |
 | ------- |
