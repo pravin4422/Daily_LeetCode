@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/pravin4422/Daily_LeetCode/tree/master/0389-find-the-difference) |
 | [0399-evaluate-division](https://github.com/pravin4422/Daily_LeetCode/tree/master/0399-evaluate-division) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pravin4422/Daily_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/pravin4422/Daily_LeetCode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/pravin4422/Daily_LeetCode/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/pravin4422/Daily_LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/pravin4422/Daily_LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0371-sum-of-two-integers) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pravin4422/Daily_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/pravin4422/Daily_LeetCode/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/pravin4422/Daily_LeetCode/tree/master/0441-arranging-coins) |
 | [0447-number-of-boomerangs](https://github.com/pravin4422/Daily_LeetCode/tree/master/0447-number-of-boomerangs) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/pravin4422/Daily_LeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/pravin4422/Daily_LeetCode/tree/master/0389-find-the-difference) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/pravin4422/Daily_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1009-complement-of-base-10-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1009-complement-of-base-10-integer) |
 ## Recursion
 |  |
