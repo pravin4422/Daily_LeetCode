@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1289-day-of-the-week](https://github.com/pravin4422/Daily_LeetCode/tree/master/1289-day-of-the-week) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1486-xor-operation-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [2383-add-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/2383-add-two-integers) |
 | [3515-find-if-digit-game-can-be-won](https://github.com/pravin4422/Daily_LeetCode/tree/master/3515-find-if-digit-game-can-be-won) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pravin4422/Daily_LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0393-utf-8-validation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0393-utf-8-validation) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pravin4422/Daily_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1009-complement-of-base-10-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1009-complement-of-base-10-integer) |
+| [1486-xor-operation-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
 | ------- |
