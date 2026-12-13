@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/pravin4422/Daily_LeetCode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1510-find-lucky-integer-in-an-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pravin4422/Daily_LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1720-decode-xored-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1720-decode-xored-array) |
 | [1734-decode-xored-permutation](https://github.com/pravin4422/Daily_LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/pravin4422/Daily_LeetCode/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1944-truncate-sentence](https://github.com/pravin4422/Daily_LeetCode/tree/master/1944-truncate-sentence) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1009-complement-of-base-10-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/pravin4422/Daily_LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1486-xor-operation-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1486-xor-operation-in-an-array) |
+| [1720-decode-xored-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1720-decode-xored-array) |
 | [1734-decode-xored-permutation](https://github.com/pravin4422/Daily_LeetCode/tree/master/1734-decode-xored-permutation) |
 ## Recursion
 |  |
