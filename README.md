@@ -321,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/pravin4422/Daily_LeetCode/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0393-utf-8-validation) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pravin4422/Daily_LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0693-binary-number-with-alternating-bits](https://github.com/pravin4422/Daily_LeetCode/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
