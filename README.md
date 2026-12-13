@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0136-single-number) |
 | [0187-repeated-dna-sequences](https://github.com/pravin4422/Daily_LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/pravin4422/Daily_LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0231-power-of-two](https://github.com/pravin4422/Daily_LeetCode/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/pravin4422/Daily_LeetCode/tree/master/0342-power-of-four) |
