@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/pravin4422/Daily_LeetCode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0930-binary-subarrays-with-sum) |
+| [0970-powerful-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0970-powerful-integers) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/pravin4422/Daily_LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/pravin4422/Daily_LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0507-perfect-number) |
 | [0633-sum-of-square-numbers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0970-powerful-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0970-powerful-integers) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/pravin4422/Daily_LeetCode/tree/master/0204-count-primes) |
 | [0845-longest-mountain-in-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/0845-longest-mountain-in-array) |
+| [0970-powerful-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0970-powerful-integers) |
 ## Number Theory
 |  |
 | ------- |
