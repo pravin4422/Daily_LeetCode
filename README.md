@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0260-single-number-iii) |
+| [0274-h-index](https://github.com/pravin4422/Daily_LeetCode/tree/master/0274-h-index) |
 | [0327-count-of-range-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0327-count-of-range-sum) |
 | [0393-utf-8-validation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0393-utf-8-validation) |
 | [0399-evaluate-division](https://github.com/pravin4422/Daily_LeetCode/tree/master/0399-evaluate-division) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pravin4422/Daily_LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pravin4422/Daily_LeetCode/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/pravin4422/Daily_LeetCode/tree/master/0274-h-index) |
 | [0389-find-the-difference](https://github.com/pravin4422/Daily_LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/pravin4422/Daily_LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0594-longest-harmonious-subsequence](https://github.com/pravin4422/Daily_LeetCode/tree/master/0594-longest-harmonious-subsequence) |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0274-h-index](https://github.com/pravin4422/Daily_LeetCode/tree/master/0274-h-index) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
 ## Greedy
 |  |
