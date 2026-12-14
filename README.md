@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1734-decode-xored-permutation](https://github.com/pravin4422/Daily_LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/pravin4422/Daily_LeetCode/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1944-truncate-sentence](https://github.com/pravin4422/Daily_LeetCode/tree/master/1944-truncate-sentence) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pravin4422/Daily_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2113-find-the-kth-largest-integer-in-the-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2113-find-the-kth-largest-integer-in-the-array) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2132-convert-1d-array-into-2d-array) |
 | [2295-replace-elements-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/pravin4422/Daily_LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pravin4422/Daily_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2132-convert-1d-array-into-2d-array) |
 ## String
 |  |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/pravin4422/Daily_LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pravin4422/Daily_LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/pravin4422/Daily_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
 | ------- |
