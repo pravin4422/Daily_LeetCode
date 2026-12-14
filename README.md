@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0132-palindrome-partitioning-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/pravin4422/Daily_LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0205-isomorphic-strings) |
 | [0214-shortest-palindrome](https://github.com/pravin4422/Daily_LeetCode/tree/master/0214-shortest-palindrome) |
 | [0290-word-pattern](https://github.com/pravin4422/Daily_LeetCode/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/pravin4422/Daily_LeetCode/tree/master/0299-bulls-and-cows) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pravin4422/Daily_LeetCode/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/pravin4422/Daily_LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/pravin4422/Daily_LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/pravin4422/Daily_LeetCode/tree/master/0290-word-pattern) |
