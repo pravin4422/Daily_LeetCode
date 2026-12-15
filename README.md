@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1734-decode-xored-permutation](https://github.com/pravin4422/Daily_LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/pravin4422/Daily_LeetCode/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1944-truncate-sentence](https://github.com/pravin4422/Daily_LeetCode/tree/master/1944-truncate-sentence) |
+| [1992-find-all-groups-of-farmland](https://github.com/pravin4422/Daily_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pravin4422/Daily_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2113-find-the-kth-largest-integer-in-the-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2113-find-the-kth-largest-integer-in-the-array) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2132-convert-1d-array-into-2d-array) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/pravin4422/Daily_LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/pravin4422/Daily_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pravin4422/Daily_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2132-convert-1d-array-into-2d-array) |
 ## String
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/pravin4422/Daily_LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1462-course-schedule-iv](https://github.com/pravin4422/Daily_LeetCode/tree/master/1462-course-schedule-iv) |
+| [1992-find-all-groups-of-farmland](https://github.com/pravin4422/Daily_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -636,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/pravin4422/Daily_LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1462-course-schedule-iv](https://github.com/pravin4422/Daily_LeetCode/tree/master/1462-course-schedule-iv) |
+| [1992-find-all-groups-of-farmland](https://github.com/pravin4422/Daily_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search Tree
 |  |
 | ------- |
