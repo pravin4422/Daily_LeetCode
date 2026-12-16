@@ -578,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/pravin4422/Daily_LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/pravin4422/Daily_LeetCode/tree/master/0399-evaluate-division) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pravin4422/Daily_LeetCode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0743-network-delay-time](https://github.com/pravin4422/Daily_LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -633,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pravin4422/Daily_LeetCode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0872-leaf-similar-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/0872-leaf-similar-trees) |
 | [0993-cousins-in-binary-tree](https://github.com/pravin4422/Daily_LeetCode/tree/master/0993-cousins-in-binary-tree) |
@@ -642,6 +644,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0399-evaluate-division](https://github.com/pravin4422/Daily_LeetCode/tree/master/0399-evaluate-division) |
 | [0508-most-frequent-subtree-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pravin4422/Daily_LeetCode/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0743-network-delay-time](https://github.com/pravin4422/Daily_LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
