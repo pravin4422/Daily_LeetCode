@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-squares-of-a-sorted-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/pravin4422/Daily_LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pravin4422/Daily_LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2113-find-the-kth-largest-integer-in-the-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2113-find-the-kth-largest-integer-in-the-array) |
@@ -632,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -640,17 +642,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0743-network-delay-time](https://github.com/pravin4422/Daily_LeetCode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1462-course-schedule-iv](https://github.com/pravin4422/Daily_LeetCode/tree/master/1462-course-schedule-iv) |
 | [1992-find-all-groups-of-farmland](https://github.com/pravin4422/Daily_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/pravin4422/Daily_LeetCode/tree/master/0508-most-frequent-subtree-sum) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pravin4422/Daily_LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Trie
 |  |
 | ------- |
