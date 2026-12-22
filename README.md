@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/pravin4422/Daily_LeetCode/tree/master/0012-integer-to-roman) |
 | [0032-longest-valid-parentheses](https://github.com/pravin4422/Daily_LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/pravin4422/Daily_LeetCode/tree/master/0044-wildcard-matching) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/pravin4422/Daily_LeetCode/tree/master/0012-integer-to-roman) |
 | [0128-longest-consecutive-sequence](https://github.com/pravin4422/Daily_LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0142-linked-list-cycle-ii) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/pravin4422/Daily_LeetCode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/pravin4422/Daily_LeetCode/tree/master/0050-powx-n) |
