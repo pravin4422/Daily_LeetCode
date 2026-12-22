@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/pravin4422/Daily_LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/pravin4422/Daily_LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/pravin4422/Daily_LeetCode/tree/master/0067-add-binary) |
+| [0089-gray-code](https://github.com/pravin4422/Daily_LeetCode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/pravin4422/Daily_LeetCode/tree/master/0204-count-primes) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/pravin4422/Daily_LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/pravin4422/Daily_LeetCode/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0136-single-number) |
 | [0187-repeated-dna-sequences](https://github.com/pravin4422/Daily_LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/pravin4422/Daily_LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
@@ -580,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/pravin4422/Daily_LeetCode/tree/master/0089-gray-code) |
 | [0257-binary-tree-paths](https://github.com/pravin4422/Daily_LeetCode/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/pravin4422/Daily_LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Breadth-First Search
