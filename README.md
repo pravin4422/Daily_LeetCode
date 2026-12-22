@@ -333,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/pravin4422/Daily_LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/pravin4422/Daily_LeetCode/tree/master/0066-plus-one) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/pravin4422/Daily_LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/pravin4422/Daily_LeetCode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/pravin4422/Daily_LeetCode/tree/master/0089-gray-code) |
