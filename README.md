@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/pravin4422/Daily_LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/pravin4422/Daily_LeetCode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/pravin4422/Daily_LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0169-majority-element](https://github.com/pravin4422/Daily_LeetCode/tree/master/0169-majority-element) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/pravin4422/Daily_LeetCode/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/pravin4422/Daily_LeetCode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/pravin4422/Daily_LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/pravin4422/Daily_LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/pravin4422/Daily_LeetCode/tree/master/0231-power-of-two) |
@@ -643,6 +645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/pravin4422/Daily_LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/pravin4422/Daily_LeetCode/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/pravin4422/Daily_LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0897-increasing-order-search-tree](https://github.com/pravin4422/Daily_LeetCode/tree/master/0897-increasing-order-search-tree) |
 | [2104-sum-of-subarray-ranges](https://github.com/pravin4422/Daily_LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/pravin4422/Daily_LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
