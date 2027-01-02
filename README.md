@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/pravin4422/Daily_LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0845-longest-mountain-in-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/0845-longest-mountain-in-array) |
+| [1025-divisor-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/pravin4422/Daily_LeetCode/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/pravin4422/Daily_LeetCode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-prison-cells-after-n-days](https://github.com/pravin4422/Daily_LeetCode/tree/master/0957-prison-cells-after-n-days) |
 | [0970-powerful-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0970-powerful-integers) |
 | [0976-largest-perimeter-triangle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1025-divisor-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/1025-divisor-game) |
 | [1030-matrix-cells-in-distance-order](https://github.com/pravin4422/Daily_LeetCode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/pravin4422/Daily_LeetCode/tree/master/1037-valid-boomerang) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
@@ -901,6 +903,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -909,6 +912,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -917,6 +921,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/pravin4422/Daily_LeetCode/tree/master/1025-divisor-game) |
 ## Euclidean Algorithm
 |  |
 | ------- |
