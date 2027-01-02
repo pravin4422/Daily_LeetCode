@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0925-long-pressed-name](https://github.com/pravin4422/Daily_LeetCode/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/pravin4422/Daily_LeetCode/tree/master/0942-di-string-match) |
 | [1023-camelcase-matching](https://github.com/pravin4422/Daily_LeetCode/tree/master/1023-camelcase-matching) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/pravin4422/Daily_LeetCode/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/pravin4422/Daily_LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1208-get-equal-substrings-within-budget](https://github.com/pravin4422/Daily_LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0970-powerful-integers](https://github.com/pravin4422/Daily_LeetCode/tree/master/0970-powerful-integers) |
 | [0976-largest-perimeter-triangle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1103-distribute-candies-to-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1137-n-th-tribonacci-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/1137-n-th-tribonacci-number) |
@@ -913,10 +915,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/pravin4422/Daily_LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/pravin4422/Daily_LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Geometry
 |  |
 | ------- |
