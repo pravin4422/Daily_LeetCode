@@ -408,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
+| [1103-distribute-candies-to-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1137-n-th-tribonacci-number](https://github.com/pravin4422/Daily_LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1154-day-of-the-year](https://github.com/pravin4422/Daily_LeetCode/tree/master/1154-day-of-the-year) |
 | [1175-prime-arrangements](https://github.com/pravin4422/Daily_LeetCode/tree/master/1175-prime-arrangements) |
@@ -512,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/pravin4422/Daily_LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/pravin4422/Daily_LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pravin4422/Daily_LeetCode/tree/master/0415-add-strings) |
+| [1103-distribute-candies-to-people](https://github.com/pravin4422/Daily_LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2132-convert-1d-array-into-2d-array) |
 | [2295-replace-elements-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Counting Sort
