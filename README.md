@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/pravin4422/Daily_LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/pravin4422/Daily_LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/pravin4422/Daily_LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1266-minimum-time-visiting-all-points](https://github.com/pravin4422/Daily_LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/pravin4422/Daily_LeetCode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1266-minimum-time-visiting-all-points](https://github.com/pravin4422/Daily_LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/pravin4422/Daily_LeetCode/tree/master/0948-bag-of-tokens) |
 | [0969-pancake-sorting](https://github.com/pravin4422/Daily_LeetCode/tree/master/0969-pancake-sorting) |
 | [0976-largest-perimeter-triangle](https://github.com/pravin4422/Daily_LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2154-minimum-moves-to-convert-string](https://github.com/pravin4422/Daily_LeetCode/tree/master/2154-minimum-moves-to-convert-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pravin4422/Daily_LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Queue
