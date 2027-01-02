@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/pravin4422/Daily_LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1217-relative-sort-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1217-relative-sort-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1266-minimum-time-visiting-all-points](https://github.com/pravin4422/Daily_LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1287-distance-between-bus-stops](https://github.com/pravin4422/Daily_LeetCode/tree/master/1287-distance-between-bus-stops) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/pravin4422/Daily_LeetCode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1510-find-lucky-integer-in-an-array) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1040-moving-stones-until-consecutive-ii](https://github.com/pravin4422/Daily_LeetCode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1093-statistics-from-a-large-sample](https://github.com/pravin4422/Daily_LeetCode/tree/master/1093-statistics-from-a-large-sample) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pravin4422/Daily_LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1266-minimum-time-visiting-all-points](https://github.com/pravin4422/Daily_LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1289-day-of-the-week](https://github.com/pravin4422/Daily_LeetCode/tree/master/1289-day-of-the-week) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pravin4422/Daily_LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/pravin4422/Daily_LeetCode/tree/master/1486-xor-operation-in-an-array) |
@@ -909,6 +911,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/pravin4422/Daily_LeetCode/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/pravin4422/Daily_LeetCode/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/pravin4422/Daily_LeetCode/tree/master/0892-surface-area-of-3d-shapes) |
+| [1266-minimum-time-visiting-all-points](https://github.com/pravin4422/Daily_LeetCode/tree/master/1266-minimum-time-visiting-all-points) |
 ## Polygons
 |  |
 | ------- |
